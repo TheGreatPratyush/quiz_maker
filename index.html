@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{  
+            margin: 0%;
+            padding: 0%;
+        }
+        main{
+            height: 100vh;
+            width: 100%;
+        }
+        #nav{
+            display: flex;
+            border: 1px solid black;
+            height: 10%;
+            width: 100%;
+        }
+        #nav #logo{
+            border: 1px solid green;
+            width: 30%;
+            height: 100%;
+            background-color: aqua;
+        }
+        
+        #nav #nav-content{
+            width: 70%;
+            height: 100%;
+            background-color: bisque;
+            display: flex;
+            align-items: center;
+            justify-content:space-around;
+        }
+        #content {
+        display: flex;
+        height: 40%;
+        border: 1px solid gold;
+        align-items: center; 
+        }
+    #content #main-content{
+                width: 50%;
+                height: 100%;
+            background-color: aliceblue;}        
+                
+    #content #image{
+                width: 50%;
+                height: 100%;
+                background-color: aliceblue;
+            }
+    #image img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+    #features,#partner{
+        height: 20%;
+        /* border: 1px solid goldenrod; */
+    }
+    #features{
+        display: flex;
+        justify-content: space-around;
+    }
+    #footer{
+        height: 10%;
+        display: flex;
+    }
+    .card{
+        height: 90%;
+        width: 200px;
+        border:1px solid green;
+        border-radius: 30px;
+    }
+    .cardlogo{
+        height: 70px;
+        width: 70px;
+        border-radius: 50%;
+        background-color: black;
+        margin:7px auto;
+    }
+    .cardlogo img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+    .cotent{
+        text-align: center;
+    }
+    #main-content h1{
+        margin-top: 50px;
+        text-align: center;
+        margin-left: 50px;
+    }
+    #main-content h2{
+        margin-top: 60px;
+        margin-left: 30px;
+        text-align: center;
+    }
+    #main-content button{
+        margin-top: 80px;
+        margin-left: 200px;
+        height: 40px;
+        width: 100px;
+        background-color: green;
+        border-radius: 40px;
+    }
+    #partner{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    #partner div{
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: 900;
+        margin-left: 50px;
+    }
+    #footer #connection{
+        width: 40%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        
+    }
+    #footer #terms{
+        width: 40%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+    #footer #space{
+        width: 20%;
+        height: 100%;
+    }
+    .footerlogo{
+        height: 50px;
+        width: 50px;
+        background-color: blanchedalmond;
+        border-radius: 50%;
+    }
+    .footerlogo img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+    #logo img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+    #footer{    
+        background-color: rgba(128, 128, 128, 0.164);
+    }
+    </style>
+</head>
+<body>
+
+    <main>
+        <div id="nav">
+            <div id="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgbb5VoQK4UatP8AnH1y4OR9F21nNMM2rwvg&s" alt=""></div>
+            <div id="nav-content">
+                <div>Home</div>
+                <div>Features</div>
+                <div>Feating</div>
+                <div>Pricing</div>
+                <div>Login</div>
+                <button>SignUp</button>
+            </div>
+        </div>
+        <div id="content">
+            <div id="main-content">
+                <h1>Quizzy : Intelligent accessing platform</h1>
+                <h2>Easiest way design share and track custom quizes for education recruting or fun</h2>
+                <a href="form.html" target="_blank"><button>Start Creating</button></a>
+            </div>
+            <div id="image"><img src="https://appsgeyser.com/blog/wp-content/uploads/2020/09/Artboard-12-2-1024x502.png" alt=""></div>
+        </div>
+        <div id="features">
+            <div class="card">
+                <div class="cardlogo"><img src="https://images-platform.99static.com//RQAlW4dTObFEcg4eie6HdnXAVps=/126x385:838x1097/fit-in/500x500/99designs-contests-attachments/73/73051/attachment_73051350" alt=""></div>
+                <div class="cotent"><h3>AI Driven Buillder</h3><p>Ai makes the task easy for you </p></div>
+            </div>
+            <div class="card">
+                <div class="cardlogo"><img src="https://thumbs.dreamstime.com/b/data-analysis-icon-black-white-vector-sign-data-analysis-icon-vector-line-logo-mark-symbol-set-collection-outline-style-326702905.jpg" alt=""></div>
+                <div class="cotent"><h3>Data & Analiyst</h3><p>Ai makes the task easy for you </p></div>
+            </div>
+            <div class="card">
+                <div class="cardlogo"><img src="https://as1.ftcdn.net/jpg/02/32/96/88/1000_F_232968848_6HcNMU7bOzsjFQCBUiWmJGrEgyBvFaKC.jpg" alt=""></div>
+                <div class="cotent"><h3>Multiple format</h3><p>Ai makes the task easy for you </p></div>
+            </div>
+            <div class="card">
+                <div class="cardlogo"><img src="https://static.vecteezy.com/system/resources/previews/024/276/608/non_2x/sharing-sign-or-symbol-in-black-and-white-color-vector.jpg" alt=""></div>
+                <div class="cotent"><h3>Easy access</h3><p>Ai makes the task easy for you </p></div>
+            </div>
+        </div>
+        <div id="partner">
+            <div>Innovate </div>
+            <div>Skillverify</div>
+            <div>Aptitude_GO</div>
+        </div>
+        <div id="footer">
+            <div id="terms">
+                <div><B>About</B></div>
+                <div><B>Contact</B></div>
+                <div><B>Terms</B></div>
+            </div>
+            <div id="space"></div>
+            <div id="connection">
+                <div class="footerlogo"><img src="https://images.freeimages.com/image/large-previews/f35/x-twitter-logo-on-black-circle-5694247.png?h=350" alt=""></div>
+                <div class="footerlogo"><img src="https://1000logos.net/wp-content/uploads/2017/02/Emblem-Instagram.jpg" alt=""></div>
+                <div class="footerlogo"><img src="https://images.seeklogo.com/logo-png/48/1/facebook-logo-png_seeklogo-480533.png" alt=""></div>
+                <div class="footerlogo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ss-h-Y9oWKXgZw2MRWrVydb-TdOdoaab9A&s" alt=""></div>
+            </div>
+        </div>
+
+    </main>
+</body>
+</html>

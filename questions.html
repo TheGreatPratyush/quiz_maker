@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Quiz Maker</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #121212; 
+    color: #e0e0e0; 
+    margin: 0;
+    padding: 0;
+}
+
+
+.form-container {
+    width: 350px;
+    background: #1f1f2e; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+    margin: 50px auto;
+}
+
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+
+input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #2a2a3d;
+    color: #e0e0e0;
+}
+
+#add {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #00bcd4; 
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#add:hover {
+    background-color: #0097a7; 
+}
+
+#cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 90%;
+    margin: 30px auto;
+    justify-content: center;
+}
+
+
+.quiz-card {
+    background: #1f1f2e; 
+    border-radius: 10px;
+    padding: 15px;
+    min-width: 300px;
+    width: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #e0e0e0;
+
+
+.btn {
+    align-self: flex-end;
+    padding: 5px 10px;
+    border: none;
+    background: #ff5252; 
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.quiz-card button:hover {
+    background: #e53935; 
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <form id="quiz-form">
+        <label>What is the Question</label>
+        <input type="text" id="question" placeholder="Enter question">
+
+        <label>Option A (Correct Answer)</label>
+        <input type="text" id="o1" placeholder="Enter correct answer">
+
+        <label>Option B</label>
+        <input type="text" id="o2" placeholder="Enter option B">
+
+        <label>Option C</label>
+        <input type="text" id="o3" placeholder="Enter option C">
+
+        <label>Option D</label>
+        <input type="text" id="o4" placeholder="Enter option D">
+
+        <button type="button" id="add">Add Question</button>
+    </form>
+</div>
+
+<div id="cards-container"></div>
+
+<!-- <script>
+let add = document.getElementById("add");
+let cardsContainer = document.getElementById("cards-container");
+
+add.addEventListener("click", function() {
+
+    let question = document.getElementById("question").value.trim();
+    let o1 = document.getElementById("o1").value.trim();
+    let o2 = document.getElementById("o2").value.trim();
+    let o3 = document.getElementById("o3").value.trim();
+    let o4 = document.getElementById("o4").value.trim();
+
+    // if(!question || !o1 || !o2 || !o3 || !o4){
+    //     alert("Please fill all fields");
+    //     return;
+    // }
+    let card = document.createElement("div");
+    card.className = "quiz-card";
+
+
+    card.innerHTML = `
+        <p><strong>Q:</strong> ${question}</p>
+        <p>A: ${o1}</p>
+        <p>B: ${o2}</p>
+        <p>C: ${o3}</p>
+        <p>D: ${o4}</p>
+    `;
+
+
+    let removeBtn = document.createElement("button");
+    removeBtn.textContent = "Remove";
+    removeBtn.addEventListener("click", function(){
+        cardsContainer.removeChild(card);
+    });
+
+    card.appendChild(removeBtn);
+
+    cardsContainer.appendChild(card);
+
+    document.getElementById("quiz-form").reset();
+});
+</script> -->
+<script src="script.js"></script>
+
+</body>
+</html>
